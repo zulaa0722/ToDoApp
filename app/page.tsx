@@ -7,7 +7,8 @@ export default function Home() {
             To-Do App
           </h1>
           <p className="max-w-md text-lg text-muted-foreground">
-            To get started, send a prompt or modify this page directly. Yep.
+            To get started, send a prompt or modify this page directly.
+            Everythings gonna be allright!
           </p>
         </div>
       </main>
